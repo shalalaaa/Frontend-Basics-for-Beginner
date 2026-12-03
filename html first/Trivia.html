@@ -3,44 +3,139 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Quiz App</title>
+  <title>Quiz App - 5 Questions</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <main class="quiz-container">
-    <header class="quiz-header">
-      <span class="badge">General Knowledge</span>
-      <span class="progress">Question 1 of 5</span>
+  <main class="quiz-wrapper">
+    <header class="quiz-banner">
+      <span class="badge">General Knowledge Quiz</span>
+      <h1>Test Your Knowledge</h1>
+      <p>Answer all 5 questions below and click submit when you are done.</p>
     </header>
 
-    <div class="progress-bar">
-      <div class="progress-fill"></div>
-    </div>
+    <form class="quiz-form">
+      <!-- Question 1 -->
+      <section class="question-card">
+        <div class="question-meta">Question 1 of 5</div>
+        <h2 class="question">Which planet is known as the Red Planet?</h2>
+        <div class="options">
+          <label class="option">
+            <input type="radio" name="q1" value="a" />
+            <span class="option-text">Venus</span>
+          </label>
+          <label class="option">
+            <input type="radio" name="q1" value="b" />
+            <span class="option-text">Mars</span>
+          </label>
+          <label class="option">
+            <input type="radio" name="q1" value="c" />
+            <span class="option-text">Jupiter</span>
+          </label>
+          <label class="option">
+            <input type="radio" name="q1" value="d" />
+            <span class="option-text">Saturn</span>
+          </label>
+        </div>
+      </section>
 
-    <h1 class="question">Which planet is known as the Red Planet?</h1>
+      <!-- Question 2 -->
+      <section class="question-card">
+        <div class="question-meta">Question 2 of 5</div>
+        <h2 class="question">What is the largest ocean on Earth?</h2>
+        <div class="options">
+          <label class="option">
+            <input type="radio" name="q2" value="a" />
+            <span class="option-text">Atlantic Ocean</span>
+          </label>
+          <label class="option">
+            <input type="radio" name="q2" value="b" />
+            <span class="option-text">Indian Ocean</span>
+          </label>
+          <label class="option">
+            <input type="radio" name="q2" value="c" />
+            <span class="option-text">Arctic Ocean</span>
+          </label>
+          <label class="option">
+            <input type="radio" name="q2" value="d" />
+            <span class="option-text">Pacific Ocean</span>
+          </label>
+        </div>
+      </section>
 
-    <form class="options">
-      <label class="option">
-        <input type="radio" name="answer" value="a" />
-        <span class="option-text">Venus</span>
-      </label>
+      <!-- Question 3 -->
+      <section class="question-card">
+        <div class="question-meta">Question 3 of 5</div>
+        <h2 class="question">Which language is primarily used to style web pages?</h2>
+        <div class="options">
+          <label class="option">
+            <input type="radio" name="q3" value="a" />
+            <span class="option-text">HTML</span>
+          </label>
+          <label class="option">
+            <input type="radio" name="q3" value="b" />
+            <span class="option-text">CSS</span>
+          </label>
+          <label class="option">
+            <input type="radio" name="q3" value="c" />
+            <span class="option-text">Python</span>
+          </label>
+          <label class="option">
+            <input type="radio" name="q3" value="d" />
+            <span class="option-text">C++</span>
+          </label>
+        </div>
+      </section>
 
-      <label class="option">
-        <input type="radio" name="answer" value="b" />
-        <span class="option-text">Mars</span>
-      </label>
+      <!-- Question 4 -->
+      <section class="question-card">
+        <div class="question-meta">Question 4 of 5</div>
+        <h2 class="question">How many continents are there on Earth?</h2>
+        <div class="options">
+          <label class="option">
+            <input type="radio" name="q4" value="a" />
+            <span class="option-text">5</span>
+          </label>
+          <label class="option">
+            <input type="radio" name="q4" value="b" />
+            <span class="option-text">6</span>
+          </label>
+          <label class="option">
+            <input type="radio" name="q4" value="c" />
+            <span class="option-text">7</span>
+          </label>
+          <label class="option">
+            <input type="radio" name="q4" value="d" />
+            <span class="option-text">8</span>
+          </label>
+        </div>
+      </section>
 
-      <label class="option">
-        <input type="radio" name="answer" value="c" />
-        <span class="option-text">Jupiter</span>
-      </label>
+      <!-- Question 5 -->
+      <section class="question-card">
+        <div class="question-meta">Question 5 of 5</div>
+        <h2 class="question">What is the chemical symbol for gold?</h2>
+        <div class="options">
+          <label class="option">
+            <input type="radio" name="q5" value="a" />
+            <span class="option-text">Go</span>
+          </label>
+          <label class="option">
+            <input type="radio" name="q5" value="b" />
+            <span class="option-text">Gd</span>
+          </label>
+          <label class="option">
+            <input type="radio" name="q5" value="c" />
+            <span class="option-text">Au</span>
+          </label>
+          <label class="option">
+            <input type="radio" name="q5" value="d" />
+            <span class="option-text">Ag</span>
+          </label>
+        </div>
+      </section>
 
-      <label class="option">
-        <input type="radio" name="answer" value="d" />
-        <span class="option-text">Saturn</span>
-      </label>
-
-      <button type="submit" class="submit-btn">Next Question</button>
+      <button type="submit" class="submit-btn">Submit Quiz</button>
     </form>
   </main>
 </body>
