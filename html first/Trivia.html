@@ -1,23 +1,47 @@
-<!--This is going to be just a prototype of my quiz website --> 
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="Trivia.css">
-    <script src="Trivia.js" defer></script>
-    <title>Trivia</title>
-
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz App</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-    <div class ="quiz- container">
-        <div id = "question-container">
-            <h3 id = "question"> Question</h3>
-            <div id = "answer-buttons"></div>
-        </div>
+  <main class="quiz-container">
+    <header class="quiz-header">
+      <span class="badge">General Knowledge</span>
+      <span class="progress">Question 1 of 5</span>
+    </header>
+
+    <div class="progress-bar">
+      <div class="progress-fill"></div>
     </div>
-    <button id ="next-btn" class="btn hide">Next</button>
-    <div id = "result" class = "hide"></div>
-    <button id = "restart-btn" class = "btn hide">Restart</button>
+
+    <h1 class="question">Which planet is known as the Red Planet?</h1>
+
+    <form class="options">
+      <label class="option">
+        <input type="radio" name="answer" value="a" />
+        <span class="option-text">Venus</span>
+      </label>
+
+      <label class="option">
+        <input type="radio" name="answer" value="b" />
+        <span class="option-text">Mars</span>
+      </label>
+
+      <label class="option">
+        <input type="radio" name="answer" value="c" />
+        <span class="option-text">Jupiter</span>
+      </label>
+
+      <label class="option">
+        <input type="radio" name="answer" value="d" />
+        <span class="option-text">Saturn</span>
+      </label>
+
+      <button type="submit" class="submit-btn">Next Question</button>
+    </form>
+  </main>
 </body>
 </html>
